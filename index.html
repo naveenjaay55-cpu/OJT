@@ -15,7 +15,9 @@
   <!-- Google Fonts: Inter & Caveat (for hand-drawn stamp notes) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind Configuration with Class-Based Night/Dark Mode -->
   <script>
@@ -174,6 +176,7 @@
         opacity: 0;
         transform: translateY(3px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
@@ -185,6 +188,7 @@
         opacity: 0;
         transform: scale(1.12) rotate(-4deg);
       }
+
       100% {
         opacity: 1;
         transform: scale(1) rotate(-1.6deg);
@@ -192,9 +196,12 @@
     }
 
     @keyframes organicFloat {
-      0%, 100% {
+
+      0%,
+      100% {
         transform: translateY(0px) rotate(0deg);
       }
+
       50% {
         transform: translateY(-4px) rotate(0.35deg);
       }
@@ -326,7 +333,8 @@
   </style>
 </head>
 
-<body class="min-h-screen flex flex-col justify-between bg-brandBg dark:bg-nightBg text-brandInk dark:text-nightText selection:bg-brandYellow selection:text-brandInk">
+<body
+  class="min-h-screen flex flex-col justify-between bg-brandBg dark:bg-nightBg text-brandInk dark:text-nightText selection:bg-brandYellow selection:text-brandInk">
 
   <!-- ========================================================================= -->
   <!-- VIEW 1: CLEAN WHITE / NIGHT ENTRANCE PAGE WITH HAND-MADE ANIMATED LOGO    -->
@@ -367,8 +375,8 @@
       <!-- COMPLETE HAND-MADE ANIMATED LOGO (Tote + Awning + Dangling Tag + Wordmark + Stamp) -->
       <div id="handmadeLogoWrapper" onclick="replayLogoSketch()" title="Click to replay hand-drawn sketch animation"
         class="relative mb-6 group cursor-pointer select-none logo-breathe">
-        <svg id="handmadeLogoSvg" class="w-[310px] sm:w-[400px] h-auto overflow-visible" viewBox="0 0 420 235" fill="none"
-          xmlns="http://www.w3.org/2000/svg">
+        <svg id="handmadeLogoSvg" class="w-[310px] sm:w-[400px] h-auto overflow-visible" viewBox="0 0 420 235"
+          fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <!-- Subtle Organic Fountain-Pen / Ink-on-Paper Displacement Filter -->
             <filter id="inkPaper" x="-8%" y="-8%" width="116%" height="116%">
@@ -384,14 +392,14 @@
               fill="#FFC93C" fill-opacity="0.32" />
 
             <!-- Hand-Drawn Canvas Tote / Storefront Bag Handle -->
-            <path class="sketch-path"
-              d="M174 52 C175 30, 192 18, 210 19 C228 20, 241 32, 242 52"
+            <path class="sketch-path" d="M174 52 C175 30, 192 18, 210 19 C228 20, 241 32, 242 52"
               stroke="var(--logo-ink)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
 
             <!-- Organic Asymmetric Tote Body -->
             <path class="sketch-path"
               d="M164 53 C182 51, 236 50, 254 53 C258 72, 261 95, 257 112 C238 116, 182 117, 162 112 C158 94, 160 71, 164 53 Z"
-              stroke="var(--logo-ink)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="var(--logo-paper)" fill-opacity="0.82" />
+              stroke="var(--logo-ink)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"
+              fill="var(--logo-paper)" fill-opacity="0.82" />
 
             <!-- Hand-Sketched Storefront Awning Scallops Across Top of Tote -->
             <path class="sketch-path-delay-1"
@@ -399,59 +407,50 @@
               stroke="var(--logo-ink)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
 
             <!-- Hanging Stitched Price Tag Dangling from Right Handle -->
-            <path class="sketch-path-delay-1"
-              d="M239 49 C252 55, 262 63, 268 72"
-              stroke="var(--logo-ink)" stroke-width="2.2" stroke-linecap="round" />
-            <path class="sketch-path-delay-2"
-              d="M266 71 L287 74 L293 97 L270 104 L261 84 Z"
-              fill="#FFC93C" stroke="#1A1C20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path class="sketch-path-delay-1" d="M239 49 C252 55, 262 63, 268 72" stroke="var(--logo-ink)"
+              stroke-width="2.2" stroke-linecap="round" />
+            <path class="sketch-path-delay-2" d="M266 71 L287 74 L293 97 L270 104 L261 84 Z" fill="#FFC93C"
+              stroke="#1A1C20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
             <!-- Price Tag Hole & Stitched Lines -->
             <circle class="sketch-fill-reveal" cx="271" cy="80" r="2.3" fill="#1A1C20" />
-            <path class="sketch-path-delay-2"
-              d="M271 89 L284 86 M273 95 L283 92"
-              stroke="#1A1C20" stroke-width="2" stroke-linecap="round" />
+            <path class="sketch-path-delay-2" d="M271 89 L284 86 M273 95 L283 92" stroke="#1A1C20" stroke-width="2"
+              stroke-linecap="round" />
 
             <!-- Hand-Stitched Pocket & Check Mark Inside Bag -->
-            <path class="sketch-path-delay-2"
-              d="M188 86 C198 85, 220 85, 231 86 L229 102 C217 104, 200 104, 189 102 Z"
+            <path class="sketch-path-delay-2" d="M188 86 C198 85, 220 85, 231 86 L229 102 C217 104, 200 104, 189 102 Z"
               stroke="var(--logo-ink)" stroke-width="2.2" stroke-dasharray="4 3.5" stroke-linecap="round" />
-            <path class="sketch-path-delay-3"
-              d="M201 94 L208 99 L221 89"
-              stroke="var(--logo-accent-text)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path class="sketch-path-delay-3" d="M201 94 L208 99 L221 89" stroke="var(--logo-accent-text)"
+              stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
 
             <!-- Hand-Drawn Little Spark / Star Doodles Around Emblem -->
-            <path class="sketch-path-delay-2"
-              d="M136 44 L141 54 L151 56 L142 61 L140 71 L135 61 L126 58 L134 53 Z"
+            <path class="sketch-path-delay-2" d="M136 44 L141 54 L151 56 L142 61 L140 71 L135 61 L126 58 L134 53 Z"
               fill="#FFC93C" stroke="var(--logo-ink)" stroke-width="2" stroke-linejoin="round" />
-            <path class="sketch-path-delay-3"
-              d="M282 40 L282 52 M276 46 L288 46"
-              stroke="var(--logo-ink)" stroke-width="2.3" stroke-linecap="round" />
-            <path class="sketch-path-delay-3"
-              d="M142 96 C145 93, 148 93, 150 96"
-              stroke="var(--logo-accent-text)" stroke-width="2.4" stroke-linecap="round" />
-            <circle class="sketch-fill-reveal" cx="297" cy="59" r="2.8" fill="#FFC93C" stroke="var(--logo-ink)" stroke-width="1.6" />
+            <path class="sketch-path-delay-3" d="M282 40 L282 52 M276 46 L288 46" stroke="var(--logo-ink)"
+              stroke-width="2.3" stroke-linecap="round" />
+            <path class="sketch-path-delay-3" d="M142 96 C145 93, 148 93, 150 96" stroke="var(--logo-accent-text)"
+              stroke-width="2.4" stroke-linecap="round" />
+            <circle class="sketch-fill-reveal" cx="297" cy="59" r="2.8" fill="#FFC93C" stroke="var(--logo-ink)"
+              stroke-width="1.6" />
 
             <!-- Bold Ink-Styled Wordmark: CAMPUS POS -->
             <g class="sketch-fill-reveal">
-              <text x="210" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="42"
-                letter-spacing="-1.5" fill="var(--logo-ink)">
+              <text x="210" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900"
+                font-size="42" letter-spacing="-1.5" fill="var(--logo-ink)">
                 CAMPUS <tspan fill="var(--logo-accent-text)">POS</tspan>
               </text>
             </g>
 
             <!-- Hand-Drawn Double Underline Flourish -->
-            <path class="sketch-path-delay-2"
-              d="M78 175 C135 169, 275 170, 343 176"
-              stroke="var(--logo-ink)" stroke-width="3.2" stroke-linecap="round" />
-            <path class="sketch-path-delay-3"
-              d="M126 184 C180 180, 265 181, 314 185"
-              stroke="#FFC93C" stroke-width="4" stroke-linecap="round" />
+            <path class="sketch-path-delay-2" d="M78 175 C135 169, 275 170, 343 176" stroke="var(--logo-ink)"
+              stroke-width="3.2" stroke-linecap="round" />
+            <path class="sketch-path-delay-3" d="M126 184 C180 180, 265 181, 314 185" stroke="#FFC93C" stroke-width="4"
+              stroke-linecap="round" />
 
             <!-- Hand-Stamped Ribbon / Frame: CAMPUS STORE • EST. 2026 -->
             <g class="sketch-stamp-reveal">
-              <path
-                d="M112 197 C155 194, 265 194, 308 197 L305 222 C262 225, 158 225, 115 222 Z"
-                fill="var(--logo-stamp-bg)" stroke="var(--logo-ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M112 197 C155 194, 265 194, 308 197 L305 222 C262 225, 158 225, 115 222 Z"
+                fill="var(--logo-stamp-bg)" stroke="var(--logo-ink)" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" />
               <text x="210" y="214" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="18"
                 letter-spacing="1.8" fill="var(--logo-ink)">
                 CAMPUS STORE • EST. 2026
@@ -521,17 +520,21 @@
       <!-- ==================== LOGIN FORM PANE (LEFT SIDE) ==================== -->
       <div
         class="form-pane login-pane absolute top-0 left-0 w-full md:w-1/2 h-full flex flex-col justify-center px-6 sm:px-10 md:px-11 z-20 py-7 bg-white dark:bg-nightCard md:bg-transparent md:dark:bg-transparent">
-        <div class="flex items-center space-x-2 text-brandAmber dark:text-brandYellow text-xs font-bold tracking-wider uppercase mb-1">
+        <div
+          class="flex items-center space-x-2 text-brandAmber dark:text-brandYellow text-xs font-bold tracking-wider uppercase mb-1">
           <i class="fa-solid fa-envelope-open-text"></i>
           <span>Secure Operator Access</span>
         </div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-brandInk dark:text-nightText mb-1.5">Operator Sign In</h2>
-        <p class="text-xs text-brandMuted dark:text-nightMuted mb-5">Sign in with your email &amp; password or Google account.</p>
+        <p class="text-xs text-brandMuted dark:text-nightMuted mb-5">Sign in with your email &amp; password or Google
+          account.</p>
 
         <form id="loginForm" onsubmit="handleLoginSubmit(event)" class="space-y-3.5">
           <!-- Email -->
           <div>
-            <label for="loginEmail" class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Email Address</label>
+            <label for="loginEmail"
+              class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Email
+              Address</label>
             <div class="relative">
               <input type="email" id="loginEmail" required autocomplete="email"
                 class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder focus:border-brandYellowHover focus:bg-white dark:focus:bg-nightBg text-brandInk dark:text-nightText text-sm py-2.5 px-3 pl-9 rounded-xl outline-none transition"
@@ -542,7 +545,8 @@
 
           <!-- Password with Show / Hide Eye Toggle -->
           <div>
-            <label for="loginPassword" class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Password</label>
+            <label for="loginPassword"
+              class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Password</label>
             <div class="relative">
               <input type="password" id="loginPassword" required minlength="6" autocomplete="current-password"
                 class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder focus:border-brandYellowHover focus:bg-white dark:focus:bg-nightBg text-brandInk dark:text-nightText text-sm py-2.5 px-3 pl-9 pr-10 rounded-xl outline-none transition"
@@ -557,7 +561,9 @@
           </div>
 
           <!-- Inline Auth Error Banner -->
-          <div id="loginErrorBox" class="hidden text-xs text-rose-700 dark:text-rose-300 bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 rounded-xl p-2.5"></div>
+          <div id="loginErrorBox"
+            class="hidden text-xs text-rose-700 dark:text-rose-300 bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 rounded-xl p-2.5">
+          </div>
 
           <!-- Submit Button -->
           <button type="submit" id="btnLoginSubmit"
@@ -569,7 +575,8 @@
           <!-- Divider -->
           <div class="relative flex items-center py-1">
             <div class="flex-grow border-t border-brandBorder dark:border-nightBorder"></div>
-            <span class="flex-shrink mx-3 text-[11px] font-semibold uppercase tracking-wider text-brandMuted dark:text-nightMuted">or</span>
+            <span
+              class="flex-shrink mx-3 text-[11px] font-semibold uppercase tracking-wider text-brandMuted dark:text-nightMuted">or</span>
             <div class="flex-grow border-t border-brandBorder dark:border-nightBorder"></div>
           </div>
 
@@ -577,10 +584,14 @@
           <button type="button" onclick="openGooglePickerModal()"
             class="w-full py-2.5 px-4 bg-white dark:bg-nightElevated hover:bg-brandSurface dark:hover:bg-nightBorder text-brandInk dark:text-nightText font-semibold text-sm rounded-xl border border-brandBorder dark:border-nightBorder shadow-sm transition flex items-center justify-center space-x-2.5 cursor-pointer">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
-              <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
-              <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z"/>
-              <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+              <path fill="#4285F4"
+                d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z" />
+              <path fill="#34A853"
+                d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z" />
+              <path fill="#FBBC05"
+                d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z" />
+              <path fill="#EA4335"
+                d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" />
             </svg>
             <span>Continue with Google</span>
           </button>
@@ -599,7 +610,8 @@
       <!-- WELCOME BACK OVERLAY (Right Side Overlay on Login) -->
       <div
         class="welcome-panel welcome-right absolute top-0 right-0 w-[42%] h-full hidden md:flex flex-col justify-center px-8 lg:px-10 z-20 text-brandInk pointer-events-none">
-        <span class="text-xs font-mono font-bold uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full w-fit mb-3 border border-brandInk/10">
+        <span
+          class="text-xs font-mono font-bold uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full w-fit mb-3 border border-brandInk/10">
           Campus POS
         </span>
         <h1 class="text-4xl font-black tracking-tight leading-none mb-3">
@@ -613,17 +625,21 @@
       <!-- ==================== REGISTER FORM PANE (RIGHT SIDE) ==================== -->
       <div
         class="form-pane register-pane absolute top-0 right-0 w-full md:w-1/2 h-full flex flex-col justify-center px-6 sm:px-10 md:px-11 z-20 py-7 bg-white dark:bg-nightCard md:bg-transparent md:dark:bg-transparent">
-        <div class="flex items-center space-x-2 text-brandAmber dark:text-brandYellow text-xs font-bold tracking-wider uppercase mb-1">
+        <div
+          class="flex items-center space-x-2 text-brandAmber dark:text-brandYellow text-xs font-bold tracking-wider uppercase mb-1">
           <i class="fa-solid fa-user-plus"></i>
           <span>New Operator Registration</span>
         </div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-brandInk dark:text-nightText mb-1.5">Create Account</h2>
-        <p class="text-xs text-brandMuted dark:text-nightMuted mb-5">Register instantly with email &amp; password or Google.</p>
+        <p class="text-xs text-brandMuted dark:text-nightMuted mb-5">Register instantly with email &amp; password or
+          Google.</p>
 
         <form id="registerForm" onsubmit="handleRegisterSubmit(event)" class="space-y-3.5">
           <!-- Email -->
           <div>
-            <label for="regEmail" class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Email Address</label>
+            <label for="regEmail"
+              class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Email
+              Address</label>
             <div class="relative">
               <input type="email" id="regEmail" required autocomplete="email"
                 class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder focus:border-brandYellowHover focus:bg-white dark:focus:bg-nightBg text-brandInk dark:text-nightText text-sm py-2.5 px-3 pl-9 rounded-xl outline-none transition"
@@ -634,7 +650,9 @@
 
           <!-- Password with Show / Hide Eye Toggle -->
           <div>
-            <label for="regPassword" class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Password (min 6 chars)</label>
+            <label for="regPassword"
+              class="block text-[11px] font-semibold text-brandMuted dark:text-nightMuted uppercase tracking-wider mb-1">Password
+              (min 6 chars)</label>
             <div class="relative">
               <input type="password" id="regPassword" required minlength="6" autocomplete="new-password"
                 class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder focus:border-brandYellowHover focus:bg-white dark:focus:bg-nightBg text-brandInk dark:text-nightText text-sm py-2.5 px-3 pl-9 pr-10 rounded-xl outline-none transition"
@@ -649,7 +667,9 @@
           </div>
 
           <!-- Inline Register Error Banner -->
-          <div id="registerErrorBox" class="hidden text-xs text-rose-700 dark:text-rose-300 bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 rounded-xl p-2.5"></div>
+          <div id="registerErrorBox"
+            class="hidden text-xs text-rose-700 dark:text-rose-300 bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 rounded-xl p-2.5">
+          </div>
 
           <!-- Submit Button -->
           <button type="submit" id="btnRegisterSubmit"
@@ -661,7 +681,8 @@
           <!-- Divider -->
           <div class="relative flex items-center py-1">
             <div class="flex-grow border-t border-brandBorder dark:border-nightBorder"></div>
-            <span class="flex-shrink mx-3 text-[11px] font-semibold uppercase tracking-wider text-brandMuted dark:text-nightMuted">or</span>
+            <span
+              class="flex-shrink mx-3 text-[11px] font-semibold uppercase tracking-wider text-brandMuted dark:text-nightMuted">or</span>
             <div class="flex-grow border-t border-brandBorder dark:border-nightBorder"></div>
           </div>
 
@@ -669,10 +690,14 @@
           <button type="button" onclick="openGooglePickerModal()"
             class="w-full py-2.5 px-4 bg-white dark:bg-nightElevated hover:bg-brandSurface dark:hover:bg-nightBorder text-brandInk dark:text-nightText font-semibold text-sm rounded-xl border border-brandBorder dark:border-nightBorder shadow-sm transition flex items-center justify-center space-x-2.5 cursor-pointer">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
-              <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
-              <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z"/>
-              <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+              <path fill="#4285F4"
+                d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z" />
+              <path fill="#34A853"
+                d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z" />
+              <path fill="#FBBC05"
+                d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z" />
+              <path fill="#EA4335"
+                d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" />
             </svg>
             <span>Continue with Google</span>
           </button>
@@ -691,7 +716,8 @@
       <!-- WELCOME OVERLAY (Left Side Overlay on Register) -->
       <div
         class="welcome-panel welcome-left absolute top-0 left-0 w-[42%] h-full hidden md:flex flex-col justify-center px-8 lg:px-10 z-20 text-brandInk pointer-events-none">
-        <span class="text-xs font-mono font-bold uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full w-fit mb-3 border border-brandInk/10">
+        <span
+          class="text-xs font-mono font-bold uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full w-fit mb-3 border border-brandInk/10">
           Join Campus POS
         </span>
         <h1 class="text-4xl font-black tracking-tight leading-none mb-3">
@@ -709,7 +735,8 @@
   <!-- ========================================================================= -->
   <!-- VIEW 3: MAIN DASHBOARD (ALL PRODUCTS, CAROUSEL, INVENTORY, HISTORY, ADMIN)-->
   <!-- ========================================================================= -->
-  <section id="viewDashboard" class="view-section view-hidden min-h-screen w-full flex flex-col bg-brandBg dark:bg-nightBg">
+  <section id="viewDashboard"
+    class="view-section view-hidden min-h-screen w-full flex flex-col bg-brandBg dark:bg-nightBg">
 
     <!-- TOP NAVIGATION HEADER BAR -->
     <header
@@ -718,13 +745,17 @@
       <!-- Left Header: Brand Logo, Role Badge & Navigation Tabs -->
       <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
         <!-- Compact Matching Hand-Drawn Emblem -->
-        <div class="flex items-center space-x-2.5 cursor-pointer" onclick="goToView('viewWelcome'); playAudio('click');">
+        <div class="flex items-center space-x-2.5 cursor-pointer"
+          onclick="goToView('viewWelcome'); playAudio('click');">
           <div class="bg-amber-50 dark:bg-nightElevated p-1.5 rounded-xl border border-brandYellow/70 shadow-sm">
             <svg class="w-6 h-6" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M18 22 C19 11, 26 7, 31 7 C37 7, 42 12, 43 22" stroke="var(--logo-ink)" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M18 22 C19 11, 26 7, 31 7 C37 7, 42 12, 43 22" stroke="var(--logo-ink)" stroke-width="3.2"
+                stroke-linecap="round" />
               <path d="M12 22 C20 21, 41 21, 48 22 C50 32, 51 44, 49 51 C40 53, 21 53, 12 51 C10 43, 10 32, 12 22 Z"
-                fill="#FFC93C" fill-opacity="0.48" stroke="var(--logo-ink)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M23 37 L28 41 L38 31" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                fill="#FFC93C" fill-opacity="0.48" stroke="var(--logo-ink)" stroke-width="3.2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M23 37 L28 41 L38 31" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </div>
           <div>
@@ -738,14 +769,17 @@
         <span class="text-brandBorder dark:text-nightBorder hidden sm:inline">|</span>
 
         <!-- Strictly Verified Role Badge (NO Role Switcher!) -->
-        <div class="flex items-center space-x-1.5 bg-brandSurface dark:bg-nightElevated px-2.5 py-1.5 rounded-xl border border-brandBorder dark:border-nightBorder text-xs">
-          <span id="navRoleBadge" class="font-bold text-brandInk dark:text-nightText px-2 py-0.5 bg-brandSurfaceAlt dark:bg-nightCard rounded-md flex items-center space-x-1.5">
+        <div
+          class="flex items-center space-x-1.5 bg-brandSurface dark:bg-nightElevated px-2.5 py-1.5 rounded-xl border border-brandBorder dark:border-nightBorder text-xs">
+          <span id="navRoleBadge"
+            class="font-bold text-brandInk dark:text-nightText px-2 py-0.5 bg-brandSurfaceAlt dark:bg-nightCard rounded-md flex items-center space-x-1.5">
             <span>C001 • Cashier</span>
           </span>
         </div>
 
         <!-- Mode Navigation Pills -->
-        <nav class="flex bg-brandSurface dark:bg-nightElevated p-1 rounded-xl border border-brandBorder dark:border-nightBorder text-xs font-semibold overflow-x-auto no-scrollbar">
+        <nav
+          class="flex bg-brandSurface dark:bg-nightElevated p-1 rounded-xl border border-brandBorder dark:border-nightBorder text-xs font-semibold overflow-x-auto no-scrollbar">
           <button id="navTabAllProducts" onclick="switchMainStageMode('allProducts')"
             class="px-3 py-1.5 rounded-lg text-brandInk bg-brandYellow font-bold transition cursor-pointer whitespace-nowrap shadow-sm">
             <i class="fa-solid fa-table-cells mr-1.5"></i>All Products
@@ -783,7 +817,8 @@
         <div class="relative">
           <input type="text" id="searchInput" oninput="handleSearchInput()" placeholder="Search SKU or item..."
             class="w-32 sm:w-44 focus:w-52 bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder focus:border-brandYellowHover focus:bg-white dark:focus:bg-nightBg text-brandInk dark:text-nightText text-xs py-1.5 px-3 pl-8 rounded-full outline-none transition-all duration-300">
-          <i class="fa-solid fa-magnifying-glass absolute left-3 top-2 text-brandMuted dark:text-nightMuted text-xs"></i>
+          <i
+            class="fa-solid fa-magnifying-glass absolute left-3 top-2 text-brandMuted dark:text-nightMuted text-xs"></i>
         </div>
 
         <!-- Prominent Night / Day Theme Toggle -->
@@ -800,17 +835,21 @@
         </button>
 
         <!-- Live Local Clock -->
-        <div class="hidden xl:flex items-center space-x-1.5 text-xs font-mono text-brandInk dark:text-nightText bg-brandSurface dark:bg-nightElevated px-3 py-1.5 rounded-xl border border-brandBorder dark:border-nightBorder">
+        <div
+          class="hidden xl:flex items-center space-x-1.5 text-xs font-mono text-brandInk dark:text-nightText bg-brandSurface dark:bg-nightElevated px-3 py-1.5 rounded-xl border border-brandBorder dark:border-nightBorder">
           <i class="fa-regular fa-clock text-brandAmber dark:text-brandYellow"></i>
           <span id="dashClock">00:00:00</span>
         </div>
 
         <!-- Authenticated User Pill -->
-        <div class="flex items-center space-x-2 bg-brandSurface dark:bg-nightElevated px-2.5 py-1.5 rounded-xl border border-brandBorder dark:border-nightBorder">
-          <div class="w-6 h-6 rounded-full bg-brandYellow text-brandInk font-extrabold flex items-center justify-center text-xs shrink-0">
+        <div
+          class="flex items-center space-x-2 bg-brandSurface dark:bg-nightElevated px-2.5 py-1.5 rounded-xl border border-brandBorder dark:border-nightBorder">
+          <div
+            class="w-6 h-6 rounded-full bg-brandYellow text-brandInk font-extrabold flex items-center justify-center text-xs shrink-0">
             <span id="userAvatar">U</span>
           </div>
-          <span id="displayUserEmail" class="text-xs font-semibold text-brandInk dark:text-nightText hidden md:inline max-w-[140px] truncate">user@gmail.com</span>
+          <span id="displayUserEmail"
+            class="text-xs font-semibold text-brandInk dark:text-nightText hidden md:inline max-w-[140px] truncate">user@gmail.com</span>
         </div>
 
         <!-- Sign Out Button -->
@@ -828,7 +867,9 @@
       <div class="flex items-center space-x-2 text-brandInk dark:text-nightText">
         <i class="fa-solid fa-shield-halved text-brandAmber dark:text-brandYellow"></i>
         <span class="font-bold">Store Admin Access Verified:</span>
-        <span class="text-brandMuted dark:text-nightMuted">Signed in as owner <strong id="ownerLockedEmailDisplay" class="text-brandInk dark:text-brandYellow font-mono"></strong>. Anyone else opening this link is strictly restricted to Cashier (C001).</span>
+        <span class="text-brandMuted dark:text-nightMuted">Signed in as owner <strong id="ownerLockedEmailDisplay"
+            class="text-brandInk dark:text-brandYellow font-mono"></strong>. Anyone else opening this link is strictly
+          restricted to Cashier (C001).</span>
       </div>
       <button onclick="switchMainStageMode('adminPanel')"
         class="text-[11px] font-extrabold text-brandInk bg-brandYellow hover:bg-brandYellowHover px-3 py-1 rounded-lg transition cursor-pointer">
@@ -848,18 +889,22 @@
         <div id="stageAllProducts" class="flex-1 flex flex-col space-y-5">
 
           <!-- Page Header & Category Filter Bar -->
-          <div class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div
+            class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <div class="flex items-center space-x-2">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-widest bg-brandYellow/35 dark:bg-brandYellow/20 text-brandInk dark:text-brandYellow px-2.5 py-0.5 rounded-full">
+                <span
+                  class="text-[10px] font-mono font-bold uppercase tracking-widest bg-brandYellow/35 dark:bg-brandYellow/20 text-brandInk dark:text-brandYellow px-2.5 py-0.5 rounded-full">
                   COMPLETE CATALOG
                 </span>
-                <span id="allProductsCountBadge" class="text-xs font-mono font-bold text-brandMuted dark:text-nightMuted">
+                <span id="allProductsCountBadge"
+                  class="text-xs font-mono font-bold text-brandMuted dark:text-nightMuted">
                   Showing 6 of 6 items
                 </span>
               </div>
               <h2 class="text-xl sm:text-2xl font-black text-brandInk dark:text-nightText mt-1">All Store Products</h2>
-              <p class="text-xs text-brandMuted dark:text-nightMuted">Every item, what it is, full specifications, live stock levels, and instant cart controls.</p>
+              <p class="text-xs text-brandMuted dark:text-nightMuted">Every item, what it is, full specifications, live
+                stock levels, and instant cart controls.</p>
             </div>
 
             <!-- Category Filter Pills -->
@@ -913,8 +958,12 @@
               <div id="peekSvgContainer" class="w-full h-full flex items-center justify-center"></div>
             </div>
             <div class="pr-2">
-              <span class="text-[9px] font-mono text-brandAmber dark:text-brandYellow font-bold block uppercase tracking-wider">Up Next</span>
-              <span id="peekProductName" class="text-xs font-bold text-brandInk dark:text-nightText block max-w-[110px] truncate">Gel Pen Pack</span>
+              <span
+                class="text-[9px] font-mono text-brandAmber dark:text-brandYellow font-bold block uppercase tracking-wider">Up
+                Next</span>
+              <span id="peekProductName"
+                class="text-xs font-bold text-brandInk dark:text-nightText block max-w-[110px] truncate">Gel Pen
+                Pack</span>
             </div>
             <i class="fa-solid fa-chevron-right text-brandMuted dark:text-nightMuted text-xs"></i>
           </div>
@@ -928,7 +977,8 @@
                 class="absolute -inset-4 rounded-full bg-brandYellow/25 blur-2xl transition duration-500"></div>
               <div id="heroDisc"
                 class="hero-disc-anim disc-slide-in w-52 h-52 sm:w-64 sm:h-64 md:w-72 md:h-72 rounded-full bg-white dark:bg-nightElevated border-4 border-brandBorder dark:border-nightBorder flex items-center justify-center p-6 shadow-xl relative z-10 group-hover:border-brandYellow transition duration-300">
-                <div id="heroSvgArt" class="w-full h-full flex items-center justify-center transform drop-shadow-md"></div>
+                <div id="heroSvgArt" class="w-full h-full flex items-center justify-center transform drop-shadow-md">
+                </div>
               </div>
             </div>
 
@@ -982,7 +1032,8 @@
               </div>
 
               <div class="text-[11px] font-mono text-brandMuted dark:text-nightMuted hidden sm:block">
-                Use <i class="fa-solid fa-arrows-left-right text-brandAmber dark:text-brandYellow"></i> Arrow Keys or Swipe
+                Use <i class="fa-solid fa-arrows-left-right text-brandAmber dark:text-brandYellow"></i> Arrow Keys or
+                Swipe
               </div>
             </div>
 
@@ -1011,8 +1062,10 @@
           class="hidden flex-1 bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 sm:p-6 overflow-hidden flex flex-col">
           <div class="flex justify-between items-center mb-4 flex-wrap gap-2">
             <div>
-              <h3 class="text-lg font-extrabold text-brandInk dark:text-nightText">Stock Allocation &amp; Inventory Audit</h3>
-              <p class="text-xs text-brandMuted dark:text-nightMuted">Real-time item stock levels across the campus store.</p>
+              <h3 class="text-lg font-extrabold text-brandInk dark:text-nightText">Stock Allocation &amp; Inventory
+                Audit</h3>
+              <p class="text-xs text-brandMuted dark:text-nightMuted">Real-time item stock levels across the campus
+                store.</p>
             </div>
             <!-- Admin-Only Add New Item Button -->
             <button id="btnInventoryAddProduct" onclick="openAddProductModal()"
@@ -1020,9 +1073,11 @@
               + Add New Item
             </button>
           </div>
-          <div class="flex-1 overflow-x-auto border border-brandBorder dark:border-nightBorder rounded-2xl bg-white dark:bg-nightBg">
+          <div
+            class="flex-1 overflow-x-auto border border-brandBorder dark:border-nightBorder rounded-2xl bg-white dark:bg-nightBg">
             <table class="w-full text-left text-xs text-brandInk dark:text-nightText">
-              <thead class="bg-brandSurfaceAlt dark:bg-nightElevated text-brandMuted dark:text-nightMuted uppercase font-mono border-b border-brandBorder dark:border-nightBorder">
+              <thead
+                class="bg-brandSurfaceAlt dark:bg-nightElevated text-brandMuted dark:text-nightMuted uppercase font-mono border-b border-brandBorder dark:border-nightBorder">
                 <tr>
                   <th class="p-3.5">SKU</th>
                   <th class="p-3.5">Product Name</th>
@@ -1045,8 +1100,10 @@
           class="hidden flex-1 bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 sm:p-6 overflow-hidden flex flex-col">
           <div class="flex justify-between items-center mb-4 flex-wrap gap-2">
             <div>
-              <h3 class="text-lg font-extrabold text-brandInk dark:text-nightText">Completed Checkout Receipts Audit</h3>
-              <p class="text-xs text-brandMuted dark:text-nightMuted">Persisted local transaction log across sessions.</p>
+              <h3 class="text-lg font-extrabold text-brandInk dark:text-nightText">Completed Checkout Receipts Audit
+              </h3>
+              <p class="text-xs text-brandMuted dark:text-nightMuted">Persisted local transaction log across sessions.
+              </p>
             </div>
             <button onclick="exportSalesLogCSV()"
               class="text-xs bg-white dark:bg-nightElevated hover:bg-brandSurfaceAlt dark:hover:bg-nightBorder text-brandInk dark:text-nightText border border-brandBorder dark:border-nightBorder px-4 py-2 rounded-xl font-bold transition flex items-center space-x-1.5 cursor-pointer shadow-sm">
@@ -1054,9 +1111,11 @@
               <span>Export CSV</span>
             </button>
           </div>
-          <div class="flex-1 overflow-x-auto border border-brandBorder dark:border-nightBorder rounded-2xl bg-white dark:bg-nightBg">
+          <div
+            class="flex-1 overflow-x-auto border border-brandBorder dark:border-nightBorder rounded-2xl bg-white dark:bg-nightBg">
             <table class="w-full text-left text-xs text-brandInk dark:text-nightText">
-              <thead class="bg-brandSurfaceAlt dark:bg-nightElevated text-brandMuted dark:text-nightMuted uppercase font-mono border-b border-brandBorder dark:border-nightBorder">
+              <thead
+                class="bg-brandSurfaceAlt dark:bg-nightElevated text-brandMuted dark:text-nightMuted uppercase font-mono border-b border-brandBorder dark:border-nightBorder">
                 <tr>
                   <th class="p-3.5">Receipt ID</th>
                   <th class="p-3.5">Timestamp</th>
@@ -1077,16 +1136,20 @@
         <div id="stageAdminPanel" class="hidden flex-1 flex flex-col space-y-5">
 
           <!-- Admin Header & Quick Store Controls -->
-          <div class="bg-amber-50/70 dark:bg-nightCard border-2 border-brandYellow/70 rounded-3xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div
+            class="bg-amber-50/70 dark:bg-nightCard border-2 border-brandYellow/70 rounded-3xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <div class="flex items-center space-x-2">
-                <span class="inline-flex items-center space-x-1.5 text-[10px] font-mono font-extrabold uppercase tracking-widest bg-brandYellow text-brandInk px-2.5 py-0.5 rounded-full">
+                <span
+                  class="inline-flex items-center space-x-1.5 text-[10px] font-mono font-extrabold uppercase tracking-widest bg-brandYellow text-brandInk px-2.5 py-0.5 rounded-full">
                   <i class="fa-solid fa-crown"></i>
                   <span>OWNER EXCLUSIVE • S001</span>
                 </span>
               </div>
-              <h2 class="text-xl sm:text-2xl font-black text-brandInk dark:text-nightText mt-1.5">Store Admin Control Center</h2>
-              <p class="text-xs text-brandMuted dark:text-nightMuted">Manage catalog items, edit pricing &amp; stock inline, audit registered operators, and control store data.</p>
+              <h2 class="text-xl sm:text-2xl font-black text-brandInk dark:text-nightText mt-1.5">Store Admin Control
+                Center</h2>
+              <p class="text-xs text-brandMuted dark:text-nightMuted">Manage catalog items, edit pricing &amp; stock
+                inline, audit registered operators, and control store data.</p>
             </div>
 
             <div class="flex flex-wrap gap-2">
@@ -1104,20 +1167,24 @@
           </div>
 
           <!-- Section 1: Manage & Edit Products Inline -->
-          <div class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 space-y-3">
+          <div
+            class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 space-y-3">
             <div class="flex items-center justify-between flex-wrap gap-2">
               <div>
                 <h3 class="text-base font-extrabold text-brandInk dark:text-nightText flex items-center space-x-2">
                   <i class="fa-solid fa-boxes-stacked text-brandAmber dark:text-brandYellow"></i>
                   <span>Manage &amp; Edit Products</span>
                 </h3>
-                <p class="text-xs text-brandMuted dark:text-nightMuted">Adjust price or stock inline, click Save, quick-restock +10, or delete an item.</p>
+                <p class="text-xs text-brandMuted dark:text-nightMuted">Adjust price or stock inline, click Save,
+                  quick-restock +10, or delete an item.</p>
               </div>
             </div>
 
-            <div class="overflow-x-auto border border-brandBorder dark:border-nightBorder rounded-2xl bg-white dark:bg-nightBg">
+            <div
+              class="overflow-x-auto border border-brandBorder dark:border-nightBorder rounded-2xl bg-white dark:bg-nightBg">
               <table class="w-full text-left text-xs text-brandInk dark:text-nightText">
-                <thead class="bg-brandSurfaceAlt dark:bg-nightElevated text-brandMuted dark:text-nightMuted uppercase font-mono border-b border-brandBorder dark:border-nightBorder">
+                <thead
+                  class="bg-brandSurfaceAlt dark:bg-nightElevated text-brandMuted dark:text-nightMuted uppercase font-mono border-b border-brandBorder dark:border-nightBorder">
                   <tr>
                     <th class="p-3">SKU</th>
                     <th class="p-3">Product</th>
@@ -1137,7 +1204,8 @@
           <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
 
             <!-- Registered Operators List -->
-            <div class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 space-y-3">
+            <div
+              class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 space-y-3">
               <div class="flex items-center justify-between">
                 <div>
                   <h3 class="text-base font-extrabold text-brandInk dark:text-nightText flex items-center space-x-2">
@@ -1146,7 +1214,9 @@
                   </h3>
                   <p class="text-xs text-brandMuted dark:text-nightMuted">All accounts registered on this terminal.</p>
                 </div>
-                <span id="adminUserCountBadge" class="text-[11px] font-mono font-bold bg-white dark:bg-nightElevated border border-brandBorder dark:border-nightBorder px-2.5 py-1 rounded-lg text-brandInk dark:text-nightText">0 users</span>
+                <span id="adminUserCountBadge"
+                  class="text-[11px] font-mono font-bold bg-white dark:bg-nightElevated border border-brandBorder dark:border-nightBorder px-2.5 py-1 rounded-lg text-brandInk dark:text-nightText">0
+                  users</span>
               </div>
 
               <div id="adminUsersList" class="space-y-2 max-h-[260px] overflow-y-auto pr-1">
@@ -1155,19 +1225,23 @@
             </div>
 
             <!-- Store Controls / Maintenance -->
-            <div class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div
+              class="bg-brandSurface dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <h3 class="text-base font-extrabold text-brandInk dark:text-nightText flex items-center space-x-2">
                   <i class="fa-solid fa-sliders text-brandAmber dark:text-brandYellow"></i>
                   <span>Store Maintenance Controls</span>
                 </h3>
-                <p class="text-xs text-brandMuted dark:text-nightMuted mt-0.5">Administrative utilities protected by owner-only authentication.</p>
+                <p class="text-xs text-brandMuted dark:text-nightMuted mt-0.5">Administrative utilities protected by
+                  owner-only authentication.</p>
 
                 <div class="mt-4 space-y-2.5">
-                  <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder flex items-center justify-between gap-3">
+                  <div
+                    class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder flex items-center justify-between gap-3">
                     <div>
                       <h4 class="text-xs font-bold text-brandInk dark:text-nightText">Reset Demo Inventory</h4>
-                      <p class="text-[11px] text-brandMuted dark:text-nightMuted">Restore the 6 default campus products &amp; stock levels.</p>
+                      <p class="text-[11px] text-brandMuted dark:text-nightMuted">Restore the 6 default campus products
+                        &amp; stock levels.</p>
                     </div>
                     <button onclick="confirmAdminAction('resetInventory')"
                       class="px-3.5 py-2 bg-brandSurfaceAlt dark:bg-nightElevated hover:bg-brandYellow text-brandInk dark:text-nightText hover:text-brandInk font-bold text-xs rounded-xl border border-brandBorder dark:border-nightBorder transition cursor-pointer shrink-0">
@@ -1175,10 +1249,12 @@
                     </button>
                   </div>
 
-                  <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder flex items-center justify-between gap-3">
+                  <div
+                    class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder flex items-center justify-between gap-3">
                     <div>
                       <h4 class="text-xs font-bold text-brandInk dark:text-nightText">Clear Sales History</h4>
-                      <p class="text-[11px] text-brandMuted dark:text-nightMuted">Permanently wipe all completed receipt logs.</p>
+                      <p class="text-[11px] text-brandMuted dark:text-nightMuted">Permanently wipe all completed receipt
+                        logs.</p>
                     </div>
                     <button onclick="confirmAdminAction('clearSales')"
                       class="px-3.5 py-2 bg-rose-50 dark:bg-rose-950/60 hover:bg-rose-600 text-rose-700 dark:text-rose-300 hover:text-white font-bold text-xs rounded-xl border border-rose-200 dark:border-rose-800 transition cursor-pointer shrink-0">
@@ -1188,7 +1264,8 @@
                 </div>
               </div>
 
-              <div class="bg-white dark:bg-nightBg p-3 rounded-xl border border-brandBorder dark:border-nightBorder text-[11px] font-mono text-brandMuted dark:text-nightMuted flex items-center justify-between">
+              <div
+                class="bg-white dark:bg-nightBg p-3 rounded-xl border border-brandBorder dark:border-nightBorder text-[11px] font-mono text-brandMuted dark:text-nightMuted flex items-center justify-between">
                 <span>Authorized Owner Emails:</span>
                 <span class="text-brandInk dark:text-brandYellow font-bold">2 Locked</span>
               </div>
@@ -1225,7 +1302,8 @@
             </button>
           </div>
 
-          <span class="text-[10px] font-mono font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800 px-2 py-0.5 rounded-md">
+          <span
+            class="text-[10px] font-mono font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800 px-2 py-0.5 rounded-md">
             LIVE ATOMIC
           </span>
         </div>
@@ -1243,26 +1321,36 @@
               <div class="space-y-1 overflow-hidden">
                 <span id="overviewSKU"
                   class="text-[10px] font-mono font-bold text-brandAmber dark:text-brandYellow bg-amber-50 dark:bg-brandYellow/15 px-2 py-0.5 rounded border border-brandYellow/50">P001</span>
-                <h4 id="overviewName" class="text-base font-extrabold text-brandInk dark:text-nightText leading-tight truncate">Spiral Notebook (200 Pgs)</h4>
+                <h4 id="overviewName"
+                  class="text-base font-extrabold text-brandInk dark:text-nightText leading-tight truncate">Spiral
+                  Notebook (200 Pgs)</h4>
                 <p id="overviewCategory" class="text-xs text-brandMuted dark:text-nightMuted">Stationery Department</p>
               </div>
             </div>
 
-            <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1.5 text-xs">
-              <span class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">What It Is &amp; Specs</span>
+            <div
+              class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1.5 text-xs">
+              <span
+                class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">What
+                It Is &amp; Specs</span>
               <p id="overviewDesc" class="text-brandInk dark:text-nightText text-xs leading-relaxed">
                 Premium 200-page ruled notebook with high-density wire binding for campus notes.
               </p>
-              <p id="overviewSpecs" class="text-[11px] font-mono text-brandMuted dark:text-nightMuted pt-1 border-t border-brandBorder/60 dark:border-nightBorder"></p>
+              <p id="overviewSpecs"
+                class="text-[11px] font-mono text-brandMuted dark:text-nightMuted pt-1 border-t border-brandBorder/60 dark:border-nightBorder">
+              </p>
             </div>
 
-            <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-2">
+            <div
+              class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-2">
               <div class="flex justify-between text-xs">
                 <span class="text-brandMuted dark:text-nightMuted font-semibold">Stock Availability</span>
-                <span id="overviewStockRatio" class="font-mono text-brandInk dark:text-nightText font-bold">45 / 50 Units</span>
+                <span id="overviewStockRatio" class="font-mono text-brandInk dark:text-nightText font-bold">45 / 50
+                  Units</span>
               </div>
               <div class="w-full h-2.5 bg-brandSurfaceAlt dark:bg-nightElevated rounded-full overflow-hidden">
-                <div id="overviewStockBar" class="h-full bg-emerald-500 rounded-full transition-all duration-500" style="width: 90%;"></div>
+                <div id="overviewStockBar" class="h-full bg-emerald-500 rounded-full transition-all duration-500"
+                  style="width: 90%;"></div>
               </div>
             </div>
           </div>
@@ -1287,7 +1375,8 @@
           <div id="cartItemsContainer" class="flex-1 min-h-[200px] max-h-[300px] overflow-y-auto space-y-2 pr-1">
           </div>
 
-          <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1.5 text-xs">
+          <div
+            class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1.5 text-xs">
             <div class="flex justify-between text-brandMuted dark:text-nightMuted">
               <span>Subtotal</span>
               <span id="cartSubtotal" class="font-mono text-brandInk dark:text-nightText font-semibold">₹0.00</span>
@@ -1298,7 +1387,8 @@
             </div>
             <div class="border-t border-brandBorder dark:border-nightBorder pt-2 flex justify-between items-center">
               <span class="text-xs font-bold text-brandInk dark:text-nightText uppercase">Total Amount</span>
-              <span id="cartGrandTotal" class="text-xl font-black font-mono text-brandAmber dark:text-brandYellow">₹0.00</span>
+              <span id="cartGrandTotal"
+                class="text-xl font-black font-mono text-brandAmber dark:text-brandYellow">₹0.00</span>
             </div>
           </div>
 
@@ -1319,25 +1409,37 @@
         <!-- SUB-TAB 3: STATS & KPIs GRID -->
         <div id="cardContentStats" class="hidden flex-1 flex flex-col justify-between space-y-4">
           <div class="grid grid-cols-2 gap-3">
-            <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
-              <span class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Active SKUs</span>
+            <div
+              class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
+              <span
+                class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Active
+                SKUs</span>
               <span id="kpiTotalProducts" class="text-xl font-black text-brandInk dark:text-nightText">6</span>
             </div>
-            <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
-              <span class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Low Stock</span>
+            <div
+              class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
+              <span
+                class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Low
+                Stock</span>
               <span id="kpiLowStock" class="text-xl font-black text-amber-600 dark:text-amber-400">1</span>
             </div>
-            <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
-              <span class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Total Sales</span>
+            <div
+              class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
+              <span
+                class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Total
+                Sales</span>
               <span id="kpiRevenue" class="text-lg font-black font-mono text-brandAmber dark:text-brandYellow">₹0</span>
             </div>
-            <div class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
-              <span class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Transactions</span>
+            <div
+              class="bg-white dark:bg-nightBg p-3.5 rounded-2xl border border-brandBorder dark:border-nightBorder space-y-1">
+              <span
+                class="text-[10px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider block">Transactions</span>
               <span id="kpiTransactions" class="text-xl font-black text-emerald-600 dark:text-emerald-400">0</span>
             </div>
           </div>
 
-          <div class="bg-white dark:bg-nightBg p-3 rounded-xl border border-brandBorder dark:border-nightBorder text-[11px] text-brandMuted dark:text-nightMuted text-center font-mono">
+          <div
+            class="bg-white dark:bg-nightBg p-3 rounded-xl border border-brandBorder dark:border-nightBorder text-[11px] text-brandMuted dark:text-nightMuted text-center font-mono">
             Local Atomic Persistence • Zero-Latency Engine
           </div>
         </div>
@@ -1353,34 +1455,45 @@
   <!-- ========================================================================= -->
   <div id="modalGooglePicker"
     class="fixed inset-0 bg-brandInk/50 dark:bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
-    <div class="bg-white dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4">
+    <div
+      class="bg-white dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4">
       <!-- Google Modal Header -->
       <div class="flex items-start justify-between">
         <div class="flex items-center space-x-3">
-          <div class="w-10 h-10 rounded-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder flex items-center justify-center">
+          <div
+            class="w-10 h-10 rounded-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder flex items-center justify-center">
             <svg class="w-5 h-5" viewBox="0 0 24 24">
-              <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
-              <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
-              <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z"/>
-              <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+              <path fill="#4285F4"
+                d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z" />
+              <path fill="#34A853"
+                d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z" />
+              <path fill="#FBBC05"
+                d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z" />
+              <path fill="#EA4335"
+                d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" />
             </svg>
           </div>
           <div>
             <h3 class="text-base font-extrabold text-brandInk dark:text-nightText">Sign in with Google</h3>
-            <p class="text-xs text-brandMuted dark:text-nightMuted">Choose an account to continue to <strong>CAMPUS POS</strong></p>
+            <p class="text-xs text-brandMuted dark:text-nightMuted">Choose an account to continue to <strong>CAMPUS
+                POS</strong></p>
           </div>
         </div>
-        <button onclick="closeGooglePickerModal()" class="text-brandMuted dark:text-nightMuted hover:text-brandInk dark:hover:text-nightText text-lg cursor-pointer">
+        <button onclick="closeGooglePickerModal()"
+          class="text-brandMuted dark:text-nightMuted hover:text-brandInk dark:hover:text-nightText text-lg cursor-pointer">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
 
       <!-- Quick-Select Accounts -->
-      <div class="divide-y divide-brandBorder dark:divide-nightBorder border border-brandBorder dark:border-nightBorder rounded-2xl overflow-hidden bg-brandSurface/50 dark:bg-nightBg/50">
+      <div
+        class="divide-y divide-brandBorder dark:divide-nightBorder border border-brandBorder dark:border-nightBorder rounded-2xl overflow-hidden bg-brandSurface/50 dark:bg-nightBg/50">
         <button type="button" onclick="signInWithGoogleAccount('naveendaila55@gmail.com')"
           class="w-full p-3.5 flex items-center justify-between hover:bg-brandSurface dark:hover:bg-nightElevated transition text-left cursor-pointer">
           <div class="flex items-center space-x-3">
-            <div class="w-9 h-9 rounded-full bg-brandYellow text-brandInk font-extrabold flex items-center justify-center text-sm">N</div>
+            <div
+              class="w-9 h-9 rounded-full bg-brandYellow text-brandInk font-extrabold flex items-center justify-center text-sm">
+              N</div>
             <div>
               <div class="text-xs font-bold text-brandInk dark:text-nightText">Naveen Daila</div>
               <div class="text-[11px] text-brandMuted dark:text-nightMuted font-mono">naveendaila55@gmail.com</div>
@@ -1392,7 +1505,9 @@
         <button type="button" onclick="signInWithGoogleAccount('naveenjaay55@gmail.com')"
           class="w-full p-3.5 flex items-center justify-between hover:bg-brandSurface dark:hover:bg-nightElevated transition text-left cursor-pointer">
           <div class="flex items-center space-x-3">
-            <div class="w-9 h-9 rounded-full bg-amber-500 text-white font-extrabold flex items-center justify-center text-sm">N</div>
+            <div
+              class="w-9 h-9 rounded-full bg-amber-500 text-white font-extrabold flex items-center justify-center text-sm">
+              N</div>
             <div>
               <div class="text-xs font-bold text-brandInk dark:text-nightText">Naveen Jaay</div>
               <div class="text-[11px] text-brandMuted dark:text-nightMuted font-mono">naveenjaay55@gmail.com</div>
@@ -1404,7 +1519,8 @@
 
       <!-- Use Another Google Account Form -->
       <form onsubmit="handleCustomGoogleSignIn(event)" class="space-y-2.5 pt-1">
-        <label for="customGoogleEmail" class="block text-[11px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider">
+        <label for="customGoogleEmail"
+          class="block text-[11px] font-bold text-brandMuted dark:text-nightMuted uppercase tracking-wider">
           <i class="fa-regular fa-circle-user mr-1"></i>Use another Google account
         </label>
         <div class="flex gap-2">
@@ -1426,13 +1542,15 @@
   <!-- ========================================================================= -->
   <div id="modalAddProduct"
     class="fixed inset-0 bg-brandInk/50 dark:bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
-    <div class="bg-white dark:bg-nightCard border-2 border-brandBorder dark:border-nightBorder rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4">
+    <div
+      class="bg-white dark:bg-nightCard border-2 border-brandBorder dark:border-nightBorder rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4">
       <div class="flex justify-between items-center border-b border-brandBorder dark:border-nightBorder pb-3">
         <h3 class="text-lg font-extrabold text-brandInk dark:text-nightText flex items-center space-x-2">
           <i class="fa-solid fa-plus-circle text-brandAmber dark:text-brandYellow"></i>
           <span>Add New Catalog Item</span>
         </h3>
-        <button onclick="closeAddProductModal()" class="text-brandMuted dark:text-nightMuted hover:text-brandInk dark:hover:text-nightText text-lg cursor-pointer">
+        <button onclick="closeAddProductModal()"
+          class="text-brandMuted dark:text-nightMuted hover:text-brandInk dark:hover:text-nightText text-lg cursor-pointer">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
@@ -1468,20 +1586,24 @@
               class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder rounded-xl p-2.5 text-xs text-brandInk dark:text-nightText outline-none focus:border-brandYellowHover">
           </div>
           <div>
-            <label class="block text-xs font-semibold text-brandMuted dark:text-nightMuted mb-1">Initial Stock Qty</label>
+            <label class="block text-xs font-semibold text-brandMuted dark:text-nightMuted mb-1">Initial Stock
+              Qty</label>
             <input type="number" min="0" id="newProdStock" required placeholder="50"
               class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder rounded-xl p-2.5 text-xs text-brandInk dark:text-nightText outline-none focus:border-brandYellowHover">
           </div>
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-brandMuted dark:text-nightMuted mb-1">What It Is (Full Description)</label>
-          <textarea id="newProdDesc" rows="2" required placeholder="Describe what this product is and how students use it..."
+          <label class="block text-xs font-semibold text-brandMuted dark:text-nightMuted mb-1">What It Is (Full
+            Description)</label>
+          <textarea id="newProdDesc" rows="2" required
+            placeholder="Describe what this product is and how students use it..."
             class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder rounded-xl p-2.5 text-xs text-brandInk dark:text-nightText outline-none focus:border-brandYellowHover"></textarea>
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-brandMuted dark:text-nightMuted mb-1">Key Specifications</label>
+          <label class="block text-xs font-semibold text-brandMuted dark:text-nightMuted mb-1">Key
+            Specifications</label>
           <input type="text" id="newProdSpecs" placeholder="e.g. Dimensions, capacity, material..."
             class="w-full bg-brandSurface dark:bg-nightElevated border border-brandBorder dark:border-nightBorder rounded-xl p-2.5 text-xs text-brandInk dark:text-nightText outline-none focus:border-brandYellowHover">
         </div>
@@ -1506,8 +1628,10 @@
   <!-- ========================================================================= -->
   <div id="modalReceipt"
     class="fixed inset-0 bg-brandInk/55 dark:bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
-    <div class="bg-white text-gray-900 rounded-2xl w-full max-w-sm p-6 shadow-2xl border border-brandBorder space-y-4 font-receipt relative">
-      <button onclick="closeReceiptModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-800 text-lg cursor-pointer">
+    <div
+      class="bg-white text-gray-900 rounded-2xl w-full max-w-sm p-6 shadow-2xl border border-brandBorder space-y-4 font-receipt relative">
+      <button onclick="closeReceiptModal()"
+        class="absolute top-4 right-4 text-gray-400 hover:text-gray-800 text-lg cursor-pointer">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
@@ -1526,7 +1650,9 @@
         </div>
 
         <div class="text-center pt-2">
-          <div class="inline-block font-mono tracking-widest text-lg font-bold bg-gray-100 px-4 py-1.5 rounded border border-gray-300" id="receiptBarcode">
+          <div
+            class="inline-block font-mono tracking-widest text-lg font-bold bg-gray-100 px-4 py-1.5 rounded border border-gray-300"
+            id="receiptBarcode">
             *TXN-0000*
           </div>
           <p class="text-[10px] text-gray-400 mt-1">ATOMIC VERIFIED TRANSACTION</p>
@@ -1549,14 +1675,18 @@
   <!-- ========================================================================= -->
   <div id="modalConfirm"
     class="fixed inset-0 bg-brandInk/55 dark:bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
-    <div class="bg-white dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl w-full max-w-sm p-6 shadow-2xl space-y-4">
+    <div
+      class="bg-white dark:bg-nightCard border border-brandBorder dark:border-nightBorder rounded-3xl w-full max-w-sm p-6 shadow-2xl space-y-4">
       <div class="flex items-center space-x-3">
-        <div class="w-10 h-10 rounded-full bg-amber-100 dark:bg-brandYellow/20 text-brandAmber dark:text-brandYellow flex items-center justify-center shrink-0">
+        <div
+          class="w-10 h-10 rounded-full bg-amber-100 dark:bg-brandYellow/20 text-brandAmber dark:text-brandYellow flex items-center justify-center shrink-0">
           <i class="fa-solid fa-triangle-exclamation"></i>
         </div>
         <div>
-          <h3 id="confirmModalTitle" class="text-base font-extrabold text-brandInk dark:text-nightText">Confirm Action</h3>
-          <p id="confirmModalDesc" class="text-xs text-brandMuted dark:text-nightMuted mt-0.5">Are you sure you want to proceed?</p>
+          <h3 id="confirmModalTitle" class="text-base font-extrabold text-brandInk dark:text-nightText">Confirm Action
+          </h3>
+          <p id="confirmModalDesc" class="text-xs text-brandMuted dark:text-nightMuted mt-0.5">Are you sure you want to
+            proceed?</p>
         </div>
       </div>
 
@@ -2644,9 +2774,9 @@
                   </div>
                 </div>
                 ${isOwner
-                  ? `<span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 px-2 py-0.5 rounded-md shrink-0"><i class="fa-solid fa-lock mr-1"></i>Protected</span>`
-                  : `<button onclick="confirmAdminAction('removeUser', '${u.email}')" class="px-2.5 py-1 text-[11px] font-bold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/50 rounded-lg cursor-pointer transition shrink-0">Remove</button>`
-                }
+                ? `<span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 px-2 py-0.5 rounded-md shrink-0"><i class="fa-solid fa-lock mr-1"></i>Protected</span>`
+                : `<button onclick="confirmAdminAction('removeUser', '${u.email}')" class="px-2.5 py-1 text-[11px] font-bold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/50 rounded-lg cursor-pointer transition shrink-0">Remove</button>`
+              }
               </div>
             `;
           }).join('');
@@ -2774,11 +2904,11 @@
           </td>
           <td class="p-3.5 text-right">
             ${admin
-              ? `<button onclick="restockItem('${p.id}', 10)" class="bg-brandYellow/35 dark:bg-brandYellow/20 hover:bg-brandYellow text-brandInk dark:text-brandYellow hover:text-brandInk border border-brandYellowHover/40 px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer">
+          ? `<button onclick="restockItem('${p.id}', 10)" class="bg-brandYellow/35 dark:bg-brandYellow/20 hover:bg-brandYellow text-brandInk dark:text-brandYellow hover:text-brandInk border border-brandYellowHover/40 px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer">
                    +10 Restock
                  </button>`
-              : `<span class="text-[11px] font-mono text-brandMuted dark:text-nightMuted">${p.stock === 0 ? 'Depleted' : p.stock <= 10 ? 'Low' : 'Healthy'}</span>`
-            }
+          : `<span class="text-[11px] font-mono text-brandMuted dark:text-nightMuted">${p.stock === 0 ? 'Depleted' : p.stock <= 10 ? 'Low' : 'Healthy'}</span>`
+        }
           </td>
         </tr>
       `).join('');
